@@ -1,6 +1,7 @@
 # GitHub connector for KIAgent
 
-Indexes your GitHub activity so Kia can answer "what did I (or a teammate) do yesterday?".
+Indexes your GitHub activity so [KIAgent](https://localkiagent.com/for/developers) can answer "what did I (or a teammate) do yesterday?".
+[Connect KIAgent to Claude or ChatGPT](https://localkiagent.com/connect).
 
 ## What is indexed
 
